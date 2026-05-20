@@ -7,6 +7,6 @@ import java.lang.annotation.Target;
 
 @Target(ElementType.FIELD)
 @Retention(RetentionPolicy.RUNTIME)
-public @interface Validate {
-    boolean notNull() default false;
+public @interface NotNull {
+    boolean value() default true;
 }

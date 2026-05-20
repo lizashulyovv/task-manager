@@ -1,12 +1,12 @@
 package com.my.taskmanager.model;
 
+import com.my.taskmanager.annotation.NotNull;
 import com.my.taskmanager.annotation.OrderType;
-import com.my.taskmanager.annotation.Validate;
 
-@OrderType("Обычный")
+@OrderType({"Обычный", "Срочный"})
 public class Order {
 
-    @Validate(notNull = true)
+    @NotNull
     private String id;
 
     private String type;
